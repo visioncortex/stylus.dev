@@ -24,8 +24,8 @@ const COLUMNS = [
   {
     title: "Vision Cortex",
     links: [
-      ["VTracer app", VTRACER],
-      ["GitHub", REPO],
+      ["VTracer App", VTRACER],
+      ["Stylus App", REPO],
     ],
   },
 ];

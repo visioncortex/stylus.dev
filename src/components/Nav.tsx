@@ -1,6 +1,4 @@
 import { useEffect, useState } from "react";
-import { REPO } from "../site";
-import { GitHubIcon } from "./Icons";
 import { useDownload } from "../useDownload";
 
 export default function Nav() {
@@ -28,10 +26,6 @@ export default function Nav() {
           <a href="#download">Download</a>
         </nav>
         <div className="nav-actions">
-          <a className="btn btn-ghost btn-sm nav-github" href={REPO} aria-label="Stylus on GitHub">
-            <GitHubIcon size={15} />
-            <span>GitHub</span>
-          </a>
           <a className="btn btn-primary btn-sm" href={download.href}>
             Download
           </a>
