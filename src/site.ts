@@ -52,7 +52,7 @@ export const FILM = {
     { at: 28, title: "Recolour vector shapes with ease" },
     { at: 40, title: "Generate photorealistic artwork too" },
     { at: 55, title: "Work alongside your agent while it works" },
-    { at: 62, title: "Use any Google Font" },
+    { at: 60, title: "Use any Google Font" },
     { at: 69, title: "Take full artistic control" },
     { at: 75, title: "Raster effects and filters" },
     { at: 95, title: "Precise path editing" },
