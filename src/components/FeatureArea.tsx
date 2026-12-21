@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Area } from "../site";
 import { useInView, useReducedMotion } from "../useInView";
 import Backdrop from "./Backdrop";
+import { ArrowIcon } from "./Icons";
 import SectionHead from "./SectionHead";
 
 /** How many times a clip plays before the demo moves to the next feature. */
@@ -90,7 +91,7 @@ export default function FeatureArea({ area, flip, children }: { area: Area; flip
                 key={f.id}
                 className={i === active ? "feature current" : "feature"}
                 onClick={(e) => {
-                  // Credits are links; let them be.
+                  // Credits and "more" are links; let them be.
                   if ((e.target as HTMLElement).closest("a")) return;
                   setPinned(true);
                   if (i !== active) show(i);
@@ -104,6 +105,13 @@ export default function FeatureArea({ area, flip, children }: { area: Area; flip
                 <div className="feature-body">
                   <div>
                     <p>{f.body}</p>
+                    {f.more && (
+                      <p>
+                        <a className="feature-more" href={f.more.href}>
+                          {f.more.label} <ArrowIcon size={12} />
+                        </a>
+                      </p>
+                    )}
                     {f.credit && (
                       <p className="credit">
                         Photo by <a href={f.credit.href}>{f.credit.name}</a> on <a href={f.credit.photo}>Unsplash</a>

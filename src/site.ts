@@ -96,6 +96,8 @@ export type Feature = {
   clip: string;
   alt: string;
   credit?: Credit;
+  /** A link under the description, to read further. */
+  more?: { label: string; href: string };
 };
 
 export type Area = {
@@ -162,6 +164,7 @@ export const AREAS: Area[] = [
         body: "Turn any raster into curves or line art, and compare the trace with the original as you tune its settings.",
         clip: "vectorize-with-vtracer",
         alt: "A raster cat illustration being vectorized with VTracer",
+        more: { label: "Learn more at vtracer.app", href: VTRACER },
       },
       {
         id: "generative-fill",

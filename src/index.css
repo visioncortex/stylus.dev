@@ -794,6 +794,19 @@ ol {
   text-wrap: pretty;
 }
 
+.feature-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.875rem;
+}
+
+.feature-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .feature-body .credit {
   font-size: 0.75rem;
   color: var(--ter);
@@ -1038,6 +1051,21 @@ ol {
   color: var(--fg);
 }
 
+.footer-legal {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.footer-link-btn {
+  color: var(--ter);
+  transition: color 0.15s ease;
+}
+
+.footer-link-btn:hover {
+  color: var(--fg);
+}
+
 .theme-switch {
   display: inline-flex;
   padding: 3px;
@@ -1065,6 +1093,40 @@ ol {
 .theme-switch button[aria-checked="true"] {
   background: var(--card-2);
   color: var(--fg);
+}
+
+/* --------------------------------------------------------------- consent */
+
+/* As on vtracer.app: a card centred at the foot of the screen, with Decline
+   and Accept at the same weight. */
+.consent {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: clamp(12px, 3vw, 24px);
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  width: min(640px, calc(100% - 24px));
+  padding: 16px 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 24px 60px -20px rgb(0 0 0 / 0.35);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--sec);
+}
+
+.consent p {
+  flex: 1 1 300px;
+}
+
+.consent-actions {
+  display: flex;
+  gap: 10px;
 }
 
 /* ---------------------------------------------------------------- motion */

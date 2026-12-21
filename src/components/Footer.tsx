@@ -1,4 +1,6 @@
 import { CHANGELOG, LATEST_RELEASE, REPO, VTRACER } from "../site";
+import { OPEN_CONSENT } from "../consent";
+import ConsentBanner from "./ConsentBanner";
 import ThemeSwitch from "./ThemeSwitch";
 
 const COLUMNS = [
@@ -53,12 +55,20 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>
-            © {new Date().getFullYear()} Vision Cortex
+          <span className="footer-legal">
+            <span>© {new Date().getFullYear()} Vision Cortex</span>
+            <button
+              type="button"
+              className="footer-link-btn"
+              onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT))}
+            >
+              Cookie settings
+            </button>
           </span>
           <ThemeSwitch />
         </div>
       </div>
+      <ConsentBanner />
     </footer>
   );
 }
