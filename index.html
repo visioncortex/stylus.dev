@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Theme, decided before anything paints so the page never flashes the
+      // wrong one. "light" or "dark" is a choice saved from the footer's
+      // switch; anything else follows the system.
+      (function () {
+        var pref = null;
+        try {
+          pref = localStorage.getItem("theme");
+        } catch (e) {}
+        var dark = pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <title>Stylus · The Cursor for graphic design</title>
+    <meta
+      name="description"
+      content="Sketch it, describe it, or both, on one canvas you share with Codex or Claude. A full vector editor where you and the agent edit the same artwork."
+    />
+    <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121119" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Stylus · The Cursor for graphic design" />
+    <meta
+      property="og:description"
+      content="Sketch it, describe it, or both, on one canvas you share with Codex or Claude."
+    />
+    <meta property="og:url" content="https://stylus.dev/" />
+    <meta property="og:image" content="https://stylus.dev/og-card.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://stylus.dev/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

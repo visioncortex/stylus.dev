@@ -1,0 +1,64 @@
+import { CHANGELOG, LATEST_RELEASE, REPO, VTRACER } from "../site";
+import ThemeSwitch from "./ThemeSwitch";
+
+const COLUMNS = [
+  {
+    title: "Product",
+    links: [
+      ["Features", "#agentic"],
+      ["Download", "#download"],
+      ["Release notes", CHANGELOG],
+      ["Latest release", LATEST_RELEASE],
+    ],
+  },
+  {
+    title: "Open source",
+    links: [
+      ["xsvg", "https://github.com/visioncortex/xsvg"],
+      ["xsvg-kit", "https://github.com/visioncortex/xsvg-kit"],
+      ["VTracer", "https://github.com/visioncortex/vtracer"],
+    ],
+  },
+  {
+    title: "Vision Cortex",
+    links: [
+      ["VTracer app", VTRACER],
+      ["GitHub", REPO],
+    ],
+  },
+];
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="shell">
+        <div className="footer-top">
+          <a className="brand" href="/">
+            <img src="/icon.png" alt="" width={24} height={24} />
+            <span>Stylus</span>
+          </a>
+          <div className="footer-cols">
+            {COLUMNS.map((c) => (
+              <nav key={c.title} aria-label={c.title}>
+                <h3>{c.title}</h3>
+                <ul>
+                  {c.links.map(([label, href]) => (
+                    <li key={label}>
+                      <a href={href}>{label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ))}
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <span>
+            © {new Date().getFullYear()} Vision Cortex
+          </span>
+          <ThemeSwitch />
+        </div>
+      </div>
+    </footer>
+  );
+}
