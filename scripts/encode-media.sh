@@ -30,23 +30,34 @@ h264 -i "$SRC/brand design.mp4" -crf 20 "$OUT/video/brand-design.mp4"
 poster "$OUT/video/brand-design.mp4" 0.5 "$OUT/video/brand-design-poster.jpg"
 
 # The five-second feature clips, already cut and encoded for the README.
-for clip in branched-history bullets-and-table connectors extract-subject gradients \
+for clip in branched-history bullets-and-table connectors gradients \
   graph-and-chart live-geometry redraw-with-agent shape-effects typography \
-  variable-width-stroke vectorize-with-vtracer; do
+  variable-width-stroke; do
   cp "$SRC/demos/$clip.mp4" "$OUT/demos/"
 done
 
-# A clip cut here, the README's way: one range of a 2880 x 1720 recording
-# (from assets/demos.txt), squeezed into five seconds at half size.
+# A clip cut here, the README's way: ranges of a 2x recording (from
+# assets/demos.txt), joined and squeezed into five seconds at half size.
+# Screen recordings have a variable frame rate, so each is made steady
+# first; otherwise trimmed ranges come out longer or shorter than written.
+#   cut "<recording>" <output> <from>-<to> [<from>-<to> ...]   (seconds)
 cut() {
-  local from=$2 to=$3
-  h264 -ss "$from" -to "$to" -i "$SRC/$1.mov" \
-    -vf "setpts=PTS*5/($to-$from),fps=30,scale=1440:860" -crf 28 "$OUT/demos/$4.mp4"
+  local mov=$1 out=$2; shift 2
+  local graph="" inputs="" total=0 n=0 range from to
+  for range in "$@"; do
+    from=${range%-*} to=${range#*-}
+    graph+="[0:v]fps=60,trim=$from:$to,setpts=PTS-STARTPTS[s$n];"
+    inputs+="[s$n]"
+    total=$((total + to - from)) n=$((n + 1))
+  done
+  graph+="${inputs}concat=n=$n:v=1:a=0,setpts=PTS*5/$total,fps=30,scale=1440:-2[v]"
+  h264 -i "$SRC/$mov.mov" -filter_complex "$graph" -map "[v]" -crf 28 "$OUT/demos/$out.mp4"
 }
 
-# Renamed from "nested graphic", with a new range; the README's copy of this
-# clip is only the WebP, so it is cut from the recording.
-cut "linked graphic and live effect" 2 30 linked-graphic-and-live-effect
+# The README's copies of these three are only WebPs, re-cut since the MP4s.
+cut "linked graphic and live effect" linked-graphic-and-live-effect 2-30
+cut "extract subject" extract-subject 1-8 62-64
+cut "vectorize with vtracer" vectorize-with-vtracer 1-4 60-64
 
 # Two clips exist in the README only as animated WebP; cut them from their
 # recordings to match the rest. Generative fill runs 25 s, so it is sped up.
