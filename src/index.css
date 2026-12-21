@@ -568,6 +568,9 @@ ol {
   .chapters {
     order: 2;
     flex-direction: row;
+    /* Centred, a row wider than the strip overflows both ways, and the part
+       off the left edge can never be scrolled to. */
+    justify-content: flex-start;
     overflow-x: auto;
     scrollbar-width: none;
     padding: 0;
