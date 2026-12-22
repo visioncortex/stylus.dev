@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="https://xsvg.visioncortex.org" viewBox="0 0 720 222" font-family="Georgia">
+<rect width="720" height="222" fill="#ffffff"/>
+<text x="28" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Cut</text>
+<rect x="28" y="52" width="148" height="92" rx="6" fill="#f6f5fd" stroke="#cdc7f0"/>
+<x:textbox x="28" y="52" width="148" height="92" fill="#1c1b22" padding="10" font-size="18" >Fresh bread every morning, baked on the premises with flour from the mill down the road.</x:textbox>
+<text x="200" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Ellipsis</text>
+<rect x="200" y="52" width="148" height="92" rx="6" fill="#f6f5fd" stroke="#cdc7f0"/>
+<x:textbox x="200" y="52" width="148" height="92" fill="#1c1b22" padding="10" font-size="18" text-overflow="ellipsis">Fresh bread every morning, baked on the premises with flour from the mill down the road.</x:textbox>
+<text x="372" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Spills past the box</text>
+<rect x="372" y="52" width="148" height="92" rx="6" fill="#f6f5fd" stroke="#cdc7f0"/>
+<x:textbox x="372" y="52" width="148" height="92" fill="#1c1b22" padding="10" font-size="18" overflow="visible">Fresh bread every morning, baked on the premises with flour from the mill down the road.</x:textbox>
+<text x="544" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Shrink</text>
+<rect x="544" y="52" width="148" height="92" rx="6" fill="#f6f5fd" stroke="#cdc7f0"/>
+<x:textbox x="544" y="52" width="148" height="92" fill="#1c1b22" padding="10" font-size="18" fit="shrink" fit-min="6">Fresh bread every morning, baked on the premises with flour from the mill down the road.</x:textbox>
+</svg>

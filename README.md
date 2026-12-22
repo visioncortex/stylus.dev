@@ -1,6 +1,6 @@
 # stylus.dev
 
-The landing page for [Stylus](https://github.com/visioncortex/stylus), the
+The landing page and knowledge base for [Stylus](https://github.com/visioncortex/stylus), the
 agentic vector graphic designer.
 
 Built with Vite + React + TypeScript and deployed to GitHub Pages on every push
@@ -48,11 +48,42 @@ npm run preview
   for timestamps; both load from Google Fonts.
 - `scripts/prerender.mjs` runs after the build and bakes the page into
   `dist/index.html`, so it is readable before JavaScript runs; `main.tsx`
-  hydrates it. It also writes `sitemap.xml`.
+  hydrates it. It also writes the knowledge base's pages and `sitemap.xml`.
 - The page title and link-preview tags are in `index.html`. The preview image,
   `public/og-card.jpg` (1200 × 630), is the Stylus repo's
   `assets/purrfect-cup-brand-exploration.png` set on the hero's lilac
   backdrop; it is made by hand, not by the media script.
+
+## Knowledge base
+
+One Markdown file per article in [`content/kb/`](content/kb): `<slug>.md`
+becomes `/kb/<slug>`, listed at `/kb/`. The design is vtracer.app's.
+
+- Front matter is `key: value` lines: `title`, `description` (160 characters
+  at most), `section` (an id from `SECTIONS` in
+  [`src/kb/copy.ts`](src/kb/copy.ts)), `order`, `published`, and optionally
+  `updated`, `image` (the social card) and `draft: true` (dev server only).
+- Start sections at `##`. `## Install it {#install}` fixes a heading's id, so
+  rewording it doesn't break links.
+- An image alone on a line becomes a figure, its title the caption. An `.mp4`
+  becomes a silent loop, with `<name>-poster.jpg` for reduced motion.
+- `![What to capture](placeholder "Caption")` holds a place for a missing
+  screenshot. The build fails while one is left in a published article, and
+  on links to missing articles, headings or figures.
+
+Screenshots go in `assets/screenshots/` and recordings in
+`assets/recordings/` (`.mov` files stay out of git).
+[`scripts/kb-figures.py`](scripts/kb-figures.py) crops and numbers the
+screenshots and encodes the recordings into `public/kb/`. Marker positions are
+in its `FIGURES` list. It needs Pillow and ffmpeg.
+
+A long recording can be cut into several clips: list them in `PARTS`.
+To keep only part of the window, add a crop to `CROPS`.
+
+Typesetting examples are `.xsvg` files in `assets/examples/`, drawn by the same
+script. That part needs macOS, `resvg` and the `xsvg` command.
+
+Articles describe what the app does, so check them against each release.
 
 ## Analytics and cookies
 
@@ -91,8 +122,8 @@ visioncortex/stylus (`../stylus-public` by default). It needs ffmpeg.
 - Most feature clips are the five-second MP4s cut for the Stylus README in
   `assets/demos/`. That repo ignores `*.mp4`, so they have to exist in your
   checkout.
-- Five clips are cut from their recordings instead: sketch to vector and
+- Six clips are cut from their recordings instead: sketch to vector and
   generative fill (sped up 2.5×), plus linked graphic and live effect,
-  extract subject and vectorize with VTracer, whose ranges follow
-  `assets/demos.txt` (`2-30`, `1-8 62-64` and `1-4 60-64`, in seconds),
-  joined and squeezed into five seconds.
+  extract subject, redraw with agent and vectorize with VTracer, whose ranges
+  follow `assets/demos.txt` (`2-30`, `1-8 62-64`, `2-12 60-75` and
+  `1-4 60-64`, in seconds), joined and squeezed into five seconds.

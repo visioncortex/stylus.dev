@@ -1,4 +1,4 @@
-import { CHANGELOG, LATEST_RELEASE, REPO, VTRACER } from "../site";
+import { CHANGELOG, GETTING_STARTED, REPO, VTRACER } from "../site";
 import { OPEN_CONSENT } from "../consent";
 import ConsentBanner from "./ConsentBanner";
 import ThemeSwitch from "./ThemeSwitch";
@@ -7,10 +7,17 @@ const COLUMNS = [
   {
     title: "Product",
     links: [
-      ["Features", "#agentic"],
-      ["Download", "#download"],
+      ["Features", "/#agentic"],
+      ["Download", "/#download"],
       ["Release notes", CHANGELOG],
-      ["Latest release", LATEST_RELEASE],
+    ],
+  },
+  {
+    title: "Learn",
+    links: [
+      ["Getting started", GETTING_STARTED],
+      ["Knowledge base", "/kb/"],
+      ["Troubleshooting", "/kb/troubleshooting"],
     ],
   },
   {

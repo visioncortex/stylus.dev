@@ -1,4 +1,4 @@
-import { STEPS } from "../site";
+import { GETTING_STARTED, STEPS } from "../site";
 import SectionHead from "./SectionHead";
 
 export default function GetStarted() {
@@ -16,6 +16,11 @@ export default function GetStarted() {
             </li>
           ))}
         </ol>
+        <p className="steps-more">
+          <a className="btn btn-ghost" href={GETTING_STARTED}>
+            Read the getting started guide
+          </a>
+        </p>
       </div>
     </section>
   );

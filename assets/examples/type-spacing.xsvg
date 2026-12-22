@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="https://xsvg.visioncortex.org" viewBox="0 0 720 206" font-family="Georgia">
+<rect width="720" height="206" fill="#ffffff"/>
+<text x="32" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Tight, −1</text>
+<x:textbox x="32" y="52" width="200" height="40" fill="#1c1b22" font-size="34" letter-spacing="-1">Sunday</x:textbox>
+<text x="262" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Normal, 0</text>
+<x:textbox x="262" y="52" width="200" height="40" fill="#1c1b22" font-size="34" letter-spacing="0">Sunday</x:textbox>
+<text x="492" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Wide, 3</text>
+<x:textbox x="492" y="52" width="200" height="40" fill="#1c1b22" font-size="34" letter-spacing="3">Sunday</x:textbox>
+<text x="32" y="140" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">As typed</text>
+<x:textbox x="32" y="154" width="320" height="28" fill="#1c1b22" font-family="Arial" font-size="17">Opening hours</x:textbox>
+<text x="376" y="140" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Capitals, letter spacing 3</text>
+<x:textbox x="376" y="154" width="320" height="28" fill="#1c1b22" font-family="Arial" font-size="17" text-transform="uppercase" letter-spacing="3">Opening hours</x:textbox>
+</svg>

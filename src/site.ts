@@ -6,6 +6,7 @@
 export const REPO = "https://github.com/visioncortex/stylus";
 export const VTRACER = "https://vtracer.app";
 export const CHANGELOG = `${REPO}/blob/main/CHANGELOG.md`;
+export const GETTING_STARTED = "/kb/getting-started";
 export const LATEST_RELEASE = `${REPO}/releases/latest`;
 
 export const VERSION = "1.0.0";
@@ -30,7 +31,7 @@ export const PLATFORMS = [
 
 export const HERO = {
   title: "Stylus is the Cursor for graphic design.",
-  sub: "Sketch it, describe it, or both, on one canvas you share with Codex or Claude.",
+  sub: "Sketch it, describe it, and work on it together, on one canvas you share with Codex or Claude.",
 };
 
 /**
@@ -62,7 +63,7 @@ export const FILM = {
 
 export const WHY = {
   title: "Why Stylus",
-  note: "Most AI image tools give you a flat picture and a “try again” button. Stylus gives you a full vector editor with shapes, gradients and layers.",
+  note: "Most AI image tools give you a flat image and a “try again” button. Stylus gives you a full vector editor with shapes, gradients and layers.",
   cards: [
     {
       title: "One canvas, two pairs of hands.",
@@ -128,6 +129,7 @@ export const AREAS: Area[] = [
         body: "Bring a rough sketch, direct the colours and poses in chat, and get back clean, editable vector paths.",
         clip: "sketch-to-vector",
         alt: "Three hand-drawn cats become colour illustrations in the same poses",
+        more: { label: "Follow the tutorial", href: "/kb/sketch-to-vector" },
       },
       {
         id: "redraw-with-agent",
@@ -135,6 +137,7 @@ export const AREAS: Area[] = [
         body: "Ask for a new pose, such as “make this cat jump”, and the revised asset updates everywhere it is placed.",
         clip: "redraw-with-agent",
         alt: "An agent redraws a cat illustration into a jumping pose",
+        more: { label: "Work with an agent", href: "/kb/work-with-an-agent#single-image" },
       },
     ],
     also: [
@@ -172,6 +175,7 @@ export const AREAS: Area[] = [
         body: "Paint a rough shape, say what it should become, such as a handbag or a belt, and a local model paints it into the photo.",
         clip: "generative-fill",
         alt: "Brushed areas on a photo become a handbag, a belt and windswept hair",
+        more: { label: "How to use Generative fill", href: "/kb/local-image-models#fill" },
         credit: unsplash("Dane Wetton", "danewett", "woman-holding-cup-walking-beside-wall-Tl80dkNQE5A"),
       },
       {
@@ -180,6 +184,7 @@ export const AREAS: Area[] = [
         body: "Describe what to keep and what to leave out, and a local model cuts the subject out onto a transparent background.",
         clip: "extract-subject",
         alt: "A person cut out of a photo onto a transparent background",
+        more: { label: "Remove a car from a photo", href: "/kb/remove-from-photo" },
         credit: unsplash(
           "Farshad Sheikhzadeh",
           "farshadsheikhzadeh",
@@ -202,7 +207,7 @@ export const AREAS: Area[] = [
   {
     id: "drawing",
     title: "Drawing and effects",
-    note: "The precision tools you’d expect from a professional illustration app, and they stay live after you use them.",
+    note: "The precision tools you’d expect from a professional illustration app, and everything you make with them remains editable.",
     tone: "sage",
     features: [
       {
@@ -211,6 +216,7 @@ export const AREAS: Area[] = [
         body: "Unite, subtract, intersect or offset shapes; the originals stay editable and the result follows every move.",
         clip: "live-geometry",
         alt: "Unite, subtract, intersect and offset shapes that stay editable",
+        more: { label: "Combine shapes", href: "/kb/geometry#combine" },
       },
       {
         id: "variable-width-stroke",
@@ -218,6 +224,7 @@ export const AREAS: Area[] = [
         body: "Widen a line at one anchor and taper it at the next to give it the weight of a real brushstroke.",
         clip: "variable-width-stroke",
         alt: "A stroke widens and tapers between anchors on a bird illustration",
+        more: { label: "Make a line thicker and thinner", href: "/kb/select-and-direct-select#stroke-width" },
       },
       {
         id: "gradients",
@@ -225,6 +232,7 @@ export const AREAS: Area[] = [
         body: "Drag colour stops, move a radial focus point, or bend a mesh, all directly on the canvas.",
         clip: "gradients",
         alt: "Linear, radial and mesh gradients edited on the canvas",
+        more: { label: "How the Gradient tool works", href: "/kb/gradient-tool" },
       },
       {
         id: "linked-graphics",
@@ -252,7 +260,7 @@ export const AREAS: Area[] = [
   {
     id: "typography",
     title: "Typography",
-    note: "Type that behaves like type: it reflows, follows paths and stays editable through every effect.",
+    note: "Set anything from a one-word logo to a multi-page brochure, and change the words whenever you need to.",
     tone: "sky",
     features: [
       {
@@ -261,6 +269,7 @@ export const AREAS: Area[] = [
         body: "Justify a column, fit text to a box, or flow a paragraph inside any shape; it reflows as you resize.",
         clip: "typography",
         alt: "Justified, fitted and shape-flowed text examples",
+        more: { label: "More about typography", href: "/kb/typography" },
       },
       {
         id: "shape-effects",
@@ -268,6 +277,7 @@ export const AREAS: Area[] = [
         body: "Set lettering along a curve or warp a word into an arch, fisheye or twist, and the text stays editable.",
         clip: "shape-effects",
         alt: "Text on a path and an arch-warped STYLUS wordmark",
+        more: { label: "Bend text and shapes", href: "/kb/distort" },
       },
     ],
     also: [
@@ -293,6 +303,7 @@ export const AREAS: Area[] = [
         body: "Organise content into bulleted lists and editable tables; double-click a cell to edit it, then press Tab to move to the next.",
         clip: "bullets-and-table",
         alt: "A bulleted launch plan beside an editable milestone table",
+        more: { label: "Make a table", href: "/kb/charts-and-tables#tables" },
       },
       {
         id: "connectors",
@@ -300,6 +311,7 @@ export const AREAS: Area[] = [
         body: "Link shapes into diagrams, and the arrows stay attached and reroute as you rearrange them.",
         clip: "connectors",
         alt: "Idea, Draft and Review boxes linked by connectors that follow a dragged box",
+        more: { label: "Connect shapes", href: "/kb/shapes-and-connectors#connect" },
       },
       {
         id: "charts",
@@ -307,6 +319,7 @@ export const AREAS: Area[] = [
         body: "Bar, line and pie charts are driven by real data; edit a value or import a CSV and the artwork updates.",
         clip: "graph-and-chart",
         alt: "Bar, line and donut charts with an editable data table",
+        more: { label: "Make a chart", href: "/kb/charts-and-tables#create" },
       },
     ],
   },
@@ -322,6 +335,7 @@ export const AREAS: Area[] = [
         body: "Jump back to any earlier edit, branch off in a new direction, and pin your favourites as named checkpoints.",
         clip: "branched-history",
         alt: "The History panel lists recent edits and checkpoints",
+        more: { label: "How branches work", href: "/kb/branched-history" },
       },
     ],
     also: [
@@ -337,7 +351,7 @@ export const FORMATS = [
   { label: "Import", body: "SVG, XSVG, PDF, AI, EPS" },
   {
     label: "Export",
-    body: "Individual artboards as SVG or PNG, a set of pages as a multipage PDF, or the editable artwork as XSVG",
+    body: "Individual artboards as SVG or PNG, multipage PDF, or editable XSVG",
   },
   { label: "Save", body: "Stylus saves your edits to a self-contained file on your device" },
 ];

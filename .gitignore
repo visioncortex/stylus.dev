@@ -5,3 +5,6 @@ build
 .DS_Store
 *.tsbuildinfo
 .claude
+
+# Screen recordings: scripts/kb-figures.py encodes them into public/kb/clips/.
+*.mov

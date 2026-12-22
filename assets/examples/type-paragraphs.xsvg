@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="https://xsvg.visioncortex.org" viewBox="0 0 720 216" font-family="Georgia">
+<rect width="720" height="216" fill="#ffffff"/>
+<text x="32" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Left, with a gap between</text>
+<x:textbox x="32" y="54" width="196" height="160" fill="#1c1b22" font-size="15" line-height="1.4" paragraph-spacing="10"><x:p >The bakery opens at seven, and by half past the first loaves are gone.</x:p><x:p >Come early on Saturdays. The cinnamon buns never last beyond nine o’clock.</x:p></x:textbox>
+<text x="262" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">First-line indent, no gap</text>
+<x:textbox x="262" y="54" width="196" height="160" fill="#1c1b22" font-size="15" line-height="1.4" paragraph-spacing="0"><x:p >The bakery opens at seven, and by half past the first loaves are gone.</x:p><x:p text-indent="18">Come early on Saturdays. The cinnamon buns never last beyond nine o’clock.</x:p></x:textbox>
+<text x="492" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Justified</text>
+<x:textbox x="492" y="54" width="196" height="160" fill="#1c1b22" font-size="15" line-height="1.4" paragraph-spacing="10"><x:p align="justify">The bakery opens at seven, and by half past the first loaves are gone.</x:p><x:p align="justify">Come early on Saturdays. The cinnamon buns never last beyond nine o’clock.</x:p></x:textbox>
+</svg>

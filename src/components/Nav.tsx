@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { GETTING_STARTED } from "../site";
 import { useDownload } from "../useDownload";
 
 export default function Nav() {
@@ -20,10 +21,11 @@ export default function Nav() {
           <span>Stylus</span>
         </a>
         <nav className="nav-links" aria-label="Sections">
-          <a href="#agentic">Features</a>
-          <a href="#open-source">Open source</a>
-          <a href="#get-started">Get started</a>
-          <a href="#download">Download</a>
+          <a href="/#agentic">Features</a>
+          <a href="/#open-source">Open source</a>
+          <a href={GETTING_STARTED}>Get started</a>
+          <a href="/kb/">Knowledge base</a>
+          <a href="/#download">Download</a>
         </nav>
         <div className="nav-actions">
           <a className="btn btn-primary btn-sm" href={download.href}>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="https://xsvg.visioncortex.org" viewBox="0 0 720 234" font-family="Georgia">
+<rect width="720" height="234" fill="#ffffff"/>
+<text x="32" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Bulleted</text>
+<x:list x="32" y="54" width="200" font-size="16" fill="#1c1b22" item-spacing="5" list="bullet"><x:li indent="0">Flour</x:li><x:li indent="1">Strong white</x:li><x:li indent="2">From the local mill</x:li><x:li indent="1">Rye</x:li><x:li indent="0">Yeast</x:li><x:li indent="0">Salt</x:li></x:list>
+<text x="262" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Numbered</text>
+<x:list x="262" y="54" width="200" font-size="16" fill="#1c1b22" item-spacing="5" list="number"><x:li indent="0">Flour</x:li><x:li indent="1">Strong white</x:li><x:li indent="2">From the local mill</x:li><x:li indent="1">Rye</x:li><x:li indent="0">Yeast</x:li><x:li indent="0">Salt</x:li></x:list>
+<text x="492" y="36" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Your own marker</text>
+<x:list x="492" y="54" width="200" font-size="16" fill="#1c1b22" item-spacing="5" list="bullet" marker="→" marker-fill="#5b47d6"><x:li indent="0">Flour</x:li><x:li indent="1">Strong white</x:li><x:li indent="2">From the local mill</x:li><x:li indent="1">Rye</x:li><x:li indent="0">Yeast</x:li><x:li indent="0">Salt</x:li></x:list>
+</svg>

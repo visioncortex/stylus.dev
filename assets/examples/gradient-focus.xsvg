@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="https://xsvg.visioncortex.org" viewBox="0 0 720 240">
+<defs>
+<radialGradient id="g0" gradientUnits="userSpaceOnUse" cx="132" cy="136" r="78" fx="132" fy="136"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#8fd8f2"/><stop offset="1" stop-color="#3f33b5"/></radialGradient>
+<radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="360" cy="136" r="78" fx="330" fy="102"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#8fd8f2"/><stop offset="1" stop-color="#3f33b5"/></radialGradient>
+<radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="588" cy="136" r="78" fx="542" fy="84"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#8fd8f2"/><stop offset="1" stop-color="#3f33b5"/></radialGradient>
+</defs>
+<rect width="720" height="240" fill="#ffffff"/>
+<text x="132" y="36" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">In the centre</text>
+<circle cx="132" cy="136" r="78" fill="url(#g0)"/>
+<text x="360" y="36" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Up and to the left</text>
+<circle cx="360" cy="136" r="78" fill="url(#g1)"/>
+<text x="588" y="36" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#5b47d6">Close to the edge</text>
+<circle cx="588" cy="136" r="78" fill="url(#g2)"/>
+</svg>

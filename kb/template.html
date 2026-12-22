@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Theme, decided before anything paints so the page never flashes the
+      // wrong one. "light" or "dark" is a choice saved from the footer's
+      // switch; anything else follows the system.
+      (function () {
+        var pref = null;
+        try {
+          pref = localStorage.getItem("theme");
+        } catch (e) {}
+        var dark = pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121119" media="(prefers-color-scheme: dark)" />
+    <!-- The shell of every knowledge base page. The rest of the head and the
+         page itself are filled in by src/kb/render.tsx. The theme script and
+         fonts are the same as index.html's. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!--kb:head-->
+  </head>
+  <body>
+    <!--kb:body-->
+    <script type="module" src="/src/kb.tsx"></script>
+  </body>
+</html>

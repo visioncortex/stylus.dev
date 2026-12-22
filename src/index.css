@@ -672,6 +672,10 @@ ol {
   color: var(--fg);
 }
 
+.steps-more {
+  margin-top: 20px;
+}
+
 .card-link {
   transition: background-color 0.15s ease;
 }
@@ -1003,11 +1007,11 @@ ol {
 
 .footer-cols {
   display: grid;
-  grid-template-columns: repeat(3, minmax(140px, auto));
+  grid-template-columns: repeat(4, minmax(130px, auto));
   gap: 32px 56px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .footer-cols {
     grid-template-columns: repeat(2, 1fr);
   }

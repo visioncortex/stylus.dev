@@ -31,7 +31,7 @@ poster "$OUT/video/brand-design.mp4" 0.5 "$OUT/video/brand-design-poster.jpg"
 
 # The five-second feature clips, already cut and encoded for the README.
 for clip in branched-history bullets-and-table connectors gradients \
-  graph-and-chart live-geometry redraw-with-agent shape-effects typography \
+  graph-and-chart live-geometry shape-effects typography \
   variable-width-stroke; do
   cp "$SRC/demos/$clip.mp4" "$OUT/demos/"
 done
@@ -54,9 +54,10 @@ cut() {
   h264 -i "$SRC/$mov.mov" -filter_complex "$graph" -map "[v]" -crf 28 "$OUT/demos/$out.mp4"
 }
 
-# The README's copies of these three are only WebPs, re-cut since the MP4s.
+# The README's copies of these four are only WebPs, re-cut since the MP4s.
 cut "linked graphic and live effect" linked-graphic-and-live-effect 2-30
 cut "extract subject" extract-subject 1-8 62-64
+cut "redraw with agent" redraw-with-agent 2-12 60-75
 cut "vectorize with vtracer" vectorize-with-vtracer 1-4 60-64
 
 # Two clips exist in the README only as animated WebP; cut them from their
