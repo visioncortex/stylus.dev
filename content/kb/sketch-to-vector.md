@@ -56,6 +56,8 @@ It works because it covers three things:
 - **What's there.** "3 cats" tells the agent how to read the lines.
 - **Which is which.** Top, left and right are clearer than "the first one".
 
+For other ways to word it, and what went wrong when we tried, see [how to turn a sketch into clip art with ChatGPT](/kb/sketch-to-clipart).
+
 If a pose drifts, add "keep the poses and arrangement exactly as drawn". If a stray mark was left on the page, ask the agent to ignore it.
 
 Not quite right? Ask for one change at a time, such as "make the grey cat lighter". Earlier versions stay in the list on the left, your sketch included, so you can always go back.

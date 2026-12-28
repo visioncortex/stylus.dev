@@ -42,7 +42,9 @@ SS = 4  # markers are drawn this much larger, then scaled down to smooth them
 # name, crop, boxes: all in pixels of the app window. Boxes are numbered in
 # order. sketch-cleanup is a photo beside
 # what VTracer made of it. agent-annotate-canvas and
-# agent-redraw-thread are frames of the site's own demo videos.
+# agent-redraw-thread are frames of the site's own demo videos. The logo-*
+# and mockup-* figures come from the Purrfect Cup project in the hero film,
+# and the clipart-* ones from the sketch in the sketch-to-vector demo.
 FIGURES = [
     ("welcome-1-account", (279, 173, 1161, 726), [(501, 342, 864, 378), (306, 235, 475, 376), (990, 669, 1054, 702)]),
     ("welcome-2-vtracer", (279, 173, 1161, 726), []),
@@ -70,6 +72,20 @@ FIGURES = [
     ("agent-history", (0, 100, 978, 640), [(60, 147, 496, 229), (145, 351, 203, 376), (99, 421, 505, 531)]),
     ("agent-recolour", None, [(165, 419, 471, 483)]),
     ("agent-redraw-thread", None, [(862, 54, 1040, 92), (313, 104, 342, 133), (58, 140, 342, 200), (367, 682, 785, 781), (371, 776, 490, 810)]),
+    ("logo-directions", None, []),
+    ("logo-wordmarks", None, []),
+    ("logo-simpler-cup", None, []),
+    ("logo-colour-pairs", None, []),
+    ("logo-cat-options", None, []),
+    ("purrfect-cup-brand", (68, 246, 1419, 699), []),
+    ("logo-pixels-to-shapes", None, []),
+    ("mockup-poster-stages", None, []),
+    ("mockup-shopfront", None, []),
+    ("mockup-london-context", None, []),
+    ("mockup-door-shadow", (500, 102, 1434, 870), [(1097, 592, 1416, 766)]),
+    ("mockup-cup-warp", (500, 102, 1434, 876), [(1100, 590, 1416, 834)]),
+    ("clipart-from-sketch", None, []),
+    ("clipart-new-poses", None, []),
 ]
 
 

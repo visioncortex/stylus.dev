@@ -34,6 +34,8 @@ If the trial ends, open **Account → VTracer** and choose **Renew trial**. Only
 
 For ink drawings, open the small menu beside the button and choose **Trace as Line Art**. Each line becomes a stroke whose thickness you can edit. The [line art tutorial](/kb/line-art) shows the whole process.
 
+For a logo made with ChatGPT, see [how to turn it into an editable vector](/kb/chatgpt-logo-to-vector).
+
 For a photo of a pencil sketch, follow the [sketch to vector tutorial](/kb/sketch-to-vector). It cleans up the photo before anything is traced.
 
 ### Change how it was traced {#edit}

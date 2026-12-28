@@ -34,6 +34,8 @@ For **Perspective** and **Free**, choose **Edit corners on canvas** and drag the
 
 **Unwarp** puts everything back.
 
+For an example, see how we [bent a logo to fit a paper cup](/kb/logo-mockups#cup).
+
 ## Text on a path {#text-on-path}
 
 Draw a curve with the [Pen or Pencil](/kb/pen-and-pencil) and leave it open. Select it and choose **Create text on path**. Stylus adds some text that follows it. Double-click to write your own.

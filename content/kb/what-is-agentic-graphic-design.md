@@ -65,6 +65,7 @@ Not every app with a chat box is agentic. Look for four things:
 
 ## Where to go next
 
+- [How to use ChatGPT for logo design](/kb/chatgpt-logo-design), with the real prompts behind the café example
 - [Getting started with Stylus](/kb/getting-started)
 - [Work with an agent in Stylus](/kb/work-with-an-agent)
 - [What is agentic vector editing?](/kb/what-is-agentic-vector-editing)

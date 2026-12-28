@@ -57,7 +57,7 @@ An asset is either [raster or vector](/kb/the-editor#assets). Open one from **As
 
 ![An agent redraws a cat illustration in a jumping pose](/demos/redraw-with-agent.mp4 "“Make this cat jump.” The new version replaces the old one everywhere it's placed.")
 
-To start from a drawing of your own, see the [sketch to vector tutorial](/kb/sketch-to-vector).
+For a whole project told through its prompts, see [how to use ChatGPT for logo design](/kb/chatgpt-logo-design). To start from a drawing of your own, see the [sketch to vector tutorial](/kb/sketch-to-vector).
 
 This opens a chat that can [see and change that asset alone](#access). Changes appear everywhere the asset is used in the project. For raster assets, earlier versions stay in the list on the left.
 

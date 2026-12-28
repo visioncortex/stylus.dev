@@ -27,7 +27,7 @@ Both can design with you in Stylus. They see the same canvas, use the same editi
 
 ## Choose Codex if {#choose-codex}
 
-- You want to explore ideas as generated images first, such as logo directions, illustrations or photo-like scenes.
+- You want to explore ideas as generated images first, such as [logo directions](/kb/chatgpt-logo-design), illustrations or photo-like scenes.
 - Your computer is short on memory or disk space.
 - You want less to set up.
 
