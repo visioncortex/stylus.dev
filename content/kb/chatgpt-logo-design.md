@@ -4,12 +4,15 @@ description: "Design a logo with ChatGPT using the prompts behind a café logo: 
 section: using
 order: 8
 published: 2026-12-28
+updated: 2026-12-29
 image: /kb/images/logo-wordmarks.webp
 ---
 
 **To design a logo with ChatGPT, start with a loose brief, choose one idea, then change one thing at a time. Settle the shape first, turn it into a vector, and leave colour until last.**
 
 This guide follows one logo from the first prompt to a shopfront. It's for Purrfect Cup, an imaginary cat café in Teddington, London, and it's the project in the film on [our home page](/).
+
+![The Purrfect Cup project, with its eight artboards: logo ideas, wordmarks, the vector logo, colour pairs, the poster, the shopfront and the takeaway cup](/preview/?file=purrfect-cup "The finished project. Page through its eight artboards, or zoom in on the curves in the viewer.")
 
 The prompts are the ones we typed, with the spelling tidied. We sent them to Codex, OpenAI's agent, which you sign in to with a ChatGPT account. It was working inside [Stylus](/), our vector editor, and made the images with GPT Image. The prompts for exploring and refining work in ChatGPT itself too. Where a step needs a design app, we say so. You won't get exactly the same images, because every result is different.
 

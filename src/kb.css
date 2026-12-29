@@ -365,6 +365,16 @@
   }
 }
 
+/* A project readers can page through (src/projects.ts). */
+.kb-project iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
 .kb-figure figcaption {
   margin-top: 10px;
   font-size: 0.875rem;

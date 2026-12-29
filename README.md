@@ -65,6 +65,9 @@ becomes `/kb/<slug>`, listed at `/kb/`. The design is vtracer.app's.
   `updated`, `image` (the social card) and `draft: true` (dev server only).
 - Start sections at `##`. `## Install it {#install}` fixes a heading's id, so
   rewording it doesn't break links.
+- `![Alt text](/preview/?file=<id> "Caption")` alone on a line embeds a Stylus
+  project, with a link to it in the full viewer, `/viewer/?file=<id>`. Projects
+  are `public/projects/<id>.xsvg`, listed in [`src/projects.ts`](src/projects.ts).
 - An image alone on a line becomes a figure, its title the caption. An `.mp4`
   becomes a silent loop, with `<name>-poster.jpg` for reduced motion.
 - `![What to capture](placeholder "Caption")` holds a place for a missing

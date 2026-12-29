@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Theme, decided before anything paints so the page never flashes the
+      // wrong one. "light" or "dark" is a choice saved from the footer's
+      // switch; anything else follows the system.
+      (function () {
+        var pref = null;
+        try {
+          pref = localStorage.getItem("theme");
+        } catch (e) {}
+        var dark = pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+    <!-- The full view of a project: /viewer/?file=<id>. See src/projects.ts. -->
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <title>Project viewer · Stylus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="viewer-bar">
+      <a class="viewer-brand" href="/"><img src="/icon.png" width="22" height="22" alt="" />Stylus</a>
+      <h1 id="title">Project viewer</h1>
+      <a id="guide" href="/kb/">Read the guide</a>
+      <a id="download" hidden download>Download .xsvg</a>
+    </header>
+    <main id="stage"></main>
+    <script type="module" src="/src/viewer.ts"></script>
+  </body>
+</html>

@@ -46,6 +46,9 @@ export default defineConfig({
     rollupOptions: {
       input: {
         index: resolve(import.meta.dirname, "index.html"),
+        // One project filling the window: embedded in articles, and in full.
+        preview: resolve(import.meta.dirname, "preview/index.html"),
+        viewer: resolve(import.meta.dirname, "viewer/index.html"),
         // The knowledge base's page shell, which prerender fills once per
         // article and then deletes.
         "kb/template": resolve(import.meta.dirname, "kb/template.html"),

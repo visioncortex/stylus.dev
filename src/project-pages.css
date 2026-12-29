@@ -1,0 +1,93 @@
+/* /preview/ and /viewer/: one project filling the window. The colours match
+   index.css, which these pages don't load. */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #26251e;
+  font: 0.875rem/1.4 "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+
+#stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+#stage > xsvg-view-interactive {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+/* The preview's drawing: as large as fits, in the shape of its artboard. */
+#stage .xsvg-stage {
+  /* Clear of the page controls. */
+  bottom: 62px;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+#stage .xsvg-stage > svg {
+  width: min(100cqw, 100cqh * var(--ratio, 1));
+  height: auto;
+  aspect-ratio: var(--ratio, 1);
+  overflow: hidden;
+}
+
+.stage-note {
+  padding: 24px;
+  text-align: center;
+}
+
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  background: #f7f7f4;
+  border-bottom: 1px solid rgb(38 37 30 / 0.12);
+  white-space: nowrap;
+}
+
+.viewer-bar h1 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: inherit;
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+
+.viewer-bar a {
+  color: inherit;
+}
+
+.viewer-bar .viewer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+[data-theme="dark"] .viewer-bar {
+  background: #121119;
+  color: #ecebf2;
+  border-color: rgb(236 235 242 / 0.12);
+}
+
+@media (max-width: 480px) {
+  #download {
+    display: none;
+  }
+}

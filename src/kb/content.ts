@@ -1,6 +1,7 @@
 import { Marked, type Tokens } from "marked";
 import { SECTIONS } from "./copy";
 import media from "./media.json";
+import { findProject } from "../projects";
 
 /**
  * The knowledge base: one Markdown file per article, content/kb/<slug>.md,
@@ -180,12 +181,24 @@ function escapeAttr(value: string) {
  * one:
  *
  *   ![Screenshot: the export dialog, dark theme](placeholder "Caption")
+ *
+ * A project from src/projects.ts is embedded by its preview's address, with a
+ * link under it to the full viewer:
+ *
+ *   ![What the project shows](/preview/?file=purrfect-cup "Caption")
  */
 function figure({ href, title, text }: Tokens.Image, onPlaceholder: () => void, fail: (msg: string) => never) {
   const caption = title ? `<figcaption>${escapeAttr(title)}</figcaption>` : "";
   if (href === "placeholder") {
     onPlaceholder();
     return `<figure class="kb-figure kb-placeholder"><div class="kb-placeholder-box"><span class="kb-placeholder-tag">Placeholder</span><span>${escapeAttr(text)}</span></div>${caption}</figure>\n`;
+  }
+  const embed = /^\/preview\/\?file=([a-z0-9-]+)(?:#\d+)?$/.exec(href);
+  if (embed) {
+    const [, id] = embed;
+    if (!findProject(id)) fail(`no project "${id}" in src/projects.ts`);
+    const caption = title ? `${escapeAttr(title)} ` : "";
+    return `<figure class="kb-figure kb-project"><iframe src="${escapeAttr(href)}" title="${escapeAttr(text)}" loading="lazy" allowfullscreen></iframe><figcaption>${caption}<a href="/viewer/?file=${id}" target="_blank" rel="noopener">Open in viewer <span aria-hidden="true">↗</span></a></figcaption></figure>\n`;
   }
   // Reserving the space keeps links to a section landing on it while the
   // figures above are still loading.
