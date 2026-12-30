@@ -55,5 +55,6 @@ For other changes to rows and columns, select the table, press **⌘P** (**Ctrl+
 
 ## Where to go next
 
+- [Stylus or Google Slides](/kb/stylus-vs-google-slides), if the chart is for a deck
 - [Typography](/kb/typography), for the text in a table
 - [Work with an agent in Stylus](/kb/work-with-an-agent)

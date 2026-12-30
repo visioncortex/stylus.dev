@@ -41,5 +41,6 @@ Duplicate an artboard before a big change, so you can compare the two. It's a go
 
 ## Where to go next
 
+- [Stylus or Google Slides](/kb/stylus-vs-google-slides), if you're making a deck
 - [Shapes, lines and arrows](/kb/shapes-and-connectors)
 - [Work with an agent in Stylus](/kb/work-with-an-agent)
