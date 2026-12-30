@@ -4,6 +4,7 @@ description: "Fix common Stylus problems: agents that aren't found or signed in,
 section: setup
 order: 6
 published: 2026-12-21
+updated: 2026-12-30
 ---
 
 Find the message or the problem you're seeing. Most fixes are in **Settings**, the gear at the bottom left of the window.
@@ -15,7 +16,7 @@ Find the message or the problem you're seeing. Most fixes are in **Settings**, t
 | The agent won't start, isn't found or is signed out | [Agents](#agents) |
 | Claude chats fine but can't make an image | [Image models](#models) |
 | **Vectorize with VTracer** fails | [VTracer](#vtracer) |
-| **Generative fill** or **Extract subject** is greyed out | [Image models](#models) |
+| **Generative fill**, **Extract subject** or **AI upscale** is greyed out | [Image models](#models) |
 | Claude Code, Codex or VS Code can't reach Stylus | [External agents](/kb/external-agents#problems) |
 
 ## Agents {#agents}
@@ -106,11 +107,11 @@ Sign-in happens in your browser. Look for a tab waiting for you there, finish, t
 
 ## Image models {#models}
 
-### Generative fill or Extract subject is greyed out {#greyed-out}
+### Generative fill, Extract subject or AI upscale is greyed out {#greyed-out}
 
 Rest the pointer on the button to see why. It's usually one of these:
 
-- **No FLUX.2 klein model is installed.** These two tools don't work with the other models. Install one in **Settings → Generative Models**.
+- **No FLUX.2 klein model is installed.** These tools don't work with the other models. Install one in **Settings → Generative Models**.
 - **The wrong size is chosen.** The menu at the top of that page must name the one you've installed, 4B or 9B.
 - **The runtime is missing.** Open the **Runtime** tab on the same page and choose **Install**.
 

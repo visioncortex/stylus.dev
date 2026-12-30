@@ -45,12 +45,15 @@ SS = 4  # markers are drawn this much larger, then scaled down to smooth them
 # agent-redraw-thread are frames of the site's own demo videos. The logo-*
 # and mockup-* figures come from the Purrfect Cup project in the hero film,
 # and the clipart-* ones from the sketch in the sketch-to-vector demo.
+# upscale-detail is the same crop of upscale-photo-original.jpeg and
+# upscale-photo-4x.jpeg, exported from Stylus.
 FIGURES = [
     ("welcome-1-account", (279, 173, 1161, 726), [(501, 342, 864, 378), (306, 235, 475, 376), (990, 669, 1054, 702)]),
     ("welcome-2-vtracer", (279, 173, 1161, 726), []),
     ("welcome-3-local-models", (279, 173, 1161, 726), [(497, 604, 940, 652), (1045, 492, 1115, 526)]),
     ("welcome-4-agents", (279, 173, 1161, 726), [(494, 335, 711, 394), (494, 413, 864, 438), (494, 458, 682, 514), (501, 532, 655, 567)]),
     ("sketch-cleanup", None, []),
+    ("upscale-detail", None, []),
     ("stylus-tour", None, [(6, 109, 44, 347), (56, 103, 347, 864), (364, 257, 416, 714), (18, 59, 379, 93), (1390, 59, 1425, 91), (6, 785, 44, 861)]),
     ("settings-vtracer", (279, 235, 1161, 664), [(497, 303, 793, 331), (497, 398, 1131, 426), (1077, 436, 1130, 467), (1002, 357, 1128, 386)]),
     ("settings-generative-models", (279, 154, 1161, 746), [(943, 226, 1128, 256), (511, 264, 632, 294), (497, 545, 940, 589), (1062, 431, 1130, 463)]),
@@ -144,6 +147,8 @@ SPEEDS = {
     "photo-compose": (2.2, [], 7.6),
     "photo-original": (2.4, [], 11.6),
     "photo-before-after": (1, [], 1.4),
+    # The second wait skips a close-up of nothing much, just after it finishes.
+    "upscale-photo": (1.1, [(6.4, 285.1, 60), (285.1, 287.73, 400), (287.73, 294.2, 1.8)], 18.8),
     "gradient-mesh-edit": (1.6, [(12, 15.1, 4)], 7.2),
     "history-branch": (1.4, [], 6.4),
     "history-switch": (1, [], 2.2),
@@ -187,6 +192,7 @@ PARTS = {
                          ("line-art-head", 26.4, 32)],
     "glyph-editing": [("lettering-set", 0, 22), ("lettering-convert", 26, 33.8),
                       ("lettering-round", 37, 50.5), ("lettering-sharpen", 51, 60.5)],
+    "ai-upscale": [("upscale-photo", 5, 306.4)],
     "shapes-and-connectors": [("shapes-connect", 0, 20.6), ("shapes-reroute", 20.6, 46.2)],
 }
 
