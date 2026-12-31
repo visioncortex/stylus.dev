@@ -1,8 +1,8 @@
 ---
 title: "How to turn a ChatGPT logo into an editable vector"
 description: "ChatGPT makes logos as PNG images. How to turn one into a clean, editable SVG: prepare the image, trace it, tidy the result and export it for print."
-section: using
-order: 9
+section: how-to
+order: 2
 published: 2026-12-28
 image: /kb/images/logo-wordmarks.webp
 ---

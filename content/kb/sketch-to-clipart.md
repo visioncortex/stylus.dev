@@ -1,8 +1,8 @@
 ---
 title: "How to turn a sketch into clip art with ChatGPT"
 description: "Turn a pencil sketch into coloured clip art with ChatGPT and keep your own poses. Three attempts at the same drawing, with the prompts and results."
-section: using
-order: 11
+section: how-to
+order: 4
 published: 2026-12-28
 image: /kb/images/clipart-from-sketch.webp
 ---

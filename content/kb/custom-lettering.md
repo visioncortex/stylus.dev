@@ -1,8 +1,8 @@
 ---
 title: "Tutorial: turn a word into custom lettering"
 description: Set a word in Stylus, convert it to a path, then round and sharpen its corners to make lettering of your own for a logo or a headline.
-section: using
-order: 6
+section: tutorials
+order: 3
 published: 2026-12-22
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Upscale a photo 2× or 4× with a local generative model"
 description: Enlarge a small photo on your own computer with AI upscale in Stylus. When to use 2× or 4×, how to remove noise and film grain, and what to check.
-section: using
-order: 13
+section: how-to
+order: 5
 published: 2026-12-30
 ---
 

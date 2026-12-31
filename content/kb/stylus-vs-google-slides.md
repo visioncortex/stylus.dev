@@ -2,7 +2,7 @@
 title: "Stylus or Google Slides: which to use for your slides"
 description: "How Stylus compares with Google Slides for shapes, diagrams, charts, type and AI, what each one can't do, and how to use the two together."
 section: using
-order: 12
+order: 4
 published: 2026-12-30
 ---
 

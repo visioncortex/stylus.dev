@@ -12,6 +12,8 @@ export const SECTIONS = [
   { id: "start", name: "Start here" },
   { id: "setup", name: "Setup" },
   { id: "using", name: "Using Stylus" },
+  { id: "tutorials", name: "Tutorials" },
+  { id: "how-to", name: "How-to guides" },
   { id: "tools", name: "Tools" },
   { id: "panels", name: "Panels" },
   { id: "concepts", name: "Concepts" },

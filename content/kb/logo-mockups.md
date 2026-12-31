@@ -1,8 +1,8 @@
 ---
 title: "How to put your logo on a poster, shopfront and cup"
 description: "Make logo mockups with ChatGPT that keep your real logo: prompts for the poster, shop and cup, and how to place, shade and bend the logo to fit."
-section: using
-order: 10
+section: how-to
+order: 3
 published: 2026-12-28
 image: /kb/images/purrfect-cup-brand.webp
 ---

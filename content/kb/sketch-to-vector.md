@@ -1,8 +1,8 @@
 ---
 title: "Tutorial: from a pencil sketch to a vector illustration"
 description: Photograph a pencil sketch, clean it up in VTracer, have an agent colour it in Stylus, and trace it into vector artwork you can edit.
-section: using
-order: 4
+section: tutorials
+order: 1
 published: 2026-12-22
 ---
 

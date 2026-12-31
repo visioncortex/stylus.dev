@@ -1,8 +1,8 @@
 ---
 title: "Tutorial: from an ink drawing to editable line art"
 description: Trace an inked drawing in Stylus so that every line becomes a stroke you can edit, then make lines thicker and thinner like a pen would.
-section: using
-order: 5
+section: tutorials
+order: 2
 published: 2026-12-22
 ---
 

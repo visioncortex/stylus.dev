@@ -1,8 +1,8 @@
 ---
 title: "Tutorial: remove a car from the background of a photo"
 description: Use Generative fill to take a person or object out of a photo, then combine it with Extract subject to clear away what's behind someone.
-section: using
-order: 7
+section: tutorials
+order: 4
 published: 2026-12-22
 ---
 

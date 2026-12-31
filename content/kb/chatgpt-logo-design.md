@@ -1,8 +1,8 @@
 ---
 title: "How to use ChatGPT for logo design: a prompt-by-prompt guide"
 description: "Design a logo with ChatGPT using the prompts behind a café logo: exploring ideas, refining one, turning it into a vector and choosing colours."
-section: using
-order: 8
+section: how-to
+order: 1
 published: 2026-12-28
 updated: 2026-12-29
 image: /kb/images/logo-wordmarks.webp
